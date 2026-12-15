@@ -3,7 +3,7 @@
 
 package:
   name: r-urlchecker
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7a9e6137ded1c5be5d927e0ac91cb84a8922d37ece5757330f7f0d258e15378d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
